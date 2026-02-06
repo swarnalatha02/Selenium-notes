@@ -1,0 +1,26 @@
+import time
+from selenium import webdriver
+opts = webdriver.ChromeOptions()
+opts.add_experimental_option("detach", True)
+c_driver=webdriver.Chrome(opts)
+# f_driver = webdriver.Firefox()
+# e_driver = webdriver.Edge()
+# e_driver = webdriver.Ie()
+c_driver.get("https://www.myntra.com")
+time.sleep(5)
+c_driver.maximize_window()
+time.sleep(5)
+# c_driver.minimize_window()
+# time.sleep(5)
+c_driver.back()
+time.sleep(5)
+c_driver.forward()
+time.sleep(5)
+c_driver.refresh()
+time.sleep(5)
+print(c_driver.current_url)
+print(c_driver.title)
+print(c_driver.name)
+c_driver.close()
+
+
